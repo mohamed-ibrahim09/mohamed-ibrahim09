@@ -53,6 +53,30 @@ Hands-on training in Linux, AWS, Docker, Kubernetes, and CI/CD.
 
 # 🧪 Projects
 
+### [AIOps-Incident-Copilot](https://github.com/mohamed-ibrahim09/AIOps-Incident-Copilot)
+
+A CloudWatch alarm fires, a Bedrock model explains it in plain English, I tap **Approve** on Telegram, and a fixed SSM runbook rolls the release back. The model has no tools and cannot act. The whole stack is one CloudFormation template, with tests and CI.
+
+`Step Functions` `Bedrock` `Lambda` `SSM` `CloudFormation`
+
+### [cloud-conscience](https://github.com/mohamed-ibrahim09/cloud-conscience)
+
+A read-only Lambda that checks four AWS regions every Monday for waste and risk. It runs 32 plain Python checks, ranks what it finds by cost, and emails what changed since last week. It costs about $0.10 a month to run.
+
+`Lambda` `Terraform` `FinOps` `Bedrock` `Python`
+
+### [As Promised](https://github.com/mohamed-ibrahim09/a-promise-you-can-keep)
+
+Before an autistic child hears a promise, this app checks who can really keep it. The AI only labels the promise. Plain TypeScript rules decide, and no AI text ever reaches the child. It works in Arabic and English. Built by two people: my part is the promise checker, sign-in, the AWS stack and CI/CD. It is a draft that no autism specialist has reviewed yet. **[Try it](https://preview-ndhj--promise-you-can-keep-v0c5sw.amplify.app)**
+
+`Amplify Gen 3` `Bedrock` `TypeScript` `Postgres`
+
+### [Doxx Yourself First](https://github.com/mohamed-ibrahim09/doxx_yourself_first)
+
+Upload a photo and see what a stalker could learn from it: hidden GPS, plates, signs and documents. It scores the risk from 0 to 100 and returns a blurred copy with no metadata. A course project by a team of six, with documented security tests.
+
+`EC2` `CloudFront` `Cognito` `Rekognition` `IAM`
+
 ### [AWS-Agentic-Travel-Assistant](https://github.com/mohamed-ibrahim09/AWS-Agentic-Travel-Assistant)
 
 <img src="./assets/flow-travel-agent.svg" width="100%" alt="Flow: client to API Gateway with Cognito, to a Lambda running a Strands agent on Bedrock Nova Lite, which uses S3 session memory, a Bedrock knowledge base for RAG and AgentCore Gateway MCP tools"/>
